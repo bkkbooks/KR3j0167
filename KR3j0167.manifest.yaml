@@ -1,0 +1,62 @@
+canonical_identifier: bkk:krp/KR3j0167/v1
+canonical_location: https://kanripo.org/bkk/KR3j0167/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 洞天清錄
+  date: '2015-08-24 23:25:58.266492'
+  source:
+    repository: kanripo
+    path: KR3j0167
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3j0167_000.yaml, hash: 'sha256:d79ed1b92f839f09225ba494dcd2e3bbe94736133e4d01bd5f1401b1802f8489'}
+  - {seq: 1, filename: KR3j0167_001.yaml, hash: 'sha256:6f0c173d536cb7496ccb85725f3887e139db7be22d610d6e47b2509b1bfbf3a7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3j0167_000.markers.yaml, hash: 'sha256:09a7c7498dcbea878bbbdbc127b36161e4ba8150b832b3febe67cebbda042b93'}
+  - {seq: 1, role: markers, filename: assets/KR3j0167_001.markers.yaml, hash: 'sha256:a37ca003ed90e7678f8d7007ed61bad77c2c90f2d21645287136b3eb5de59f8a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3j0167_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 398
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3j0167_WYG_000-3a
+    span:
+    - body
+    - 398
+    - 708
+  label: 原序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3j0167_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 13922
+  label: 洞天清錄
+  type: section
+  level: 1
+hash: sha256:6493d17f87fe340c5baeb28532a434186737f17165d4a9a1ac685574fa67b44b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
