@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR3j0167_000.yaml, hash: 'sha256:a589f0a2982e682a4191195076bf049c9a7fa6fe37fb7b8b084974f620d7d311'}
   - {seq: 1, filename: KR3j0167_001.yaml, hash: 'sha256:0f2045ca53e29966bbf277ae5331167ca62aca0b65a581e3066cdb361b6dfdd6'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3j0167_000.markers.yaml, hash: 'sha256:b4a98607d7141fb36552c10970dee7746f15f8b5a7362474d9191691448feff6'}
-  - {seq: 1, role: markers, filename: assets/KR3j0167_001.markers.yaml, hash: 'sha256:de1487b505fc0d03384d458cb77022b6d502d01edb67a8eb59549b256db5d0cc'}
+  - {seq: 0, role: markers, filename: assets/KR3j0167_000.markers.yaml, hash: 'sha256:76ac01b103dd68fbe6d9ef425a2351bc71bf6c2eaa8775da92c866b18e2c26b6'}
+  - {seq: 1, role: markers, filename: assets/KR3j0167_001.markers.yaml, hash: 'sha256:f71dcff0c0644965406b2f27ace643c9d6a6d3229744a527d40d50f9f6289103'}
 table_of_contents:
 - ref:
     seq: 0
@@ -56,7 +56,7 @@ table_of_contents:
   label: 洞天清錄
   type: section
   level: 1
-hash: sha256:3eabf592a2858166a7fb7bcd6757498ce5382a05323062c43566eff0d3916e0c
+hash: sha256:abab126f5d6c92f0a2a8322a76d9d674569b38837a0dfe1afe875899d1a9d147
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

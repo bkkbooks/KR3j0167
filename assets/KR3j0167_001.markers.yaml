@@ -527,6 +527,7 @@ markers:
       ', id: KR3j0167_krp_001-bkkkrnewl113}
   - {type: line-break, offset: 1694, content: '', id: KR3j0167_WYG_001-7a06}
   - {type: punctuation, offset: 1700, content: (, id: KR3j0167_krp_001-bkkpn1}
+  - {type: voice, offset: 1700, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 1701, content: /, id: KR3j0167_krp_001-bkkpn2}
   - {type: punctuation, offset: 1702, content: ), id: KR3j0167_krp_001-bkkpn3}
   - {type: 'kr:newline', offset: 1702, content: '
@@ -4353,6 +4354,7 @@ markers:
       ', id: KR3j0167_krp_001-bkkkrnewl933}
   - {type: line-break, offset: 13378, content: '', id: KR3j0167_WYG_001-52b07}
   - {type: punctuation, offset: 13387, content: (, id: KR3j0167_krp_001-bkkpn4}
+  - {type: voice, offset: 13387, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 13388, content: /, id: KR3j0167_krp_001-bkkpn5}
   - {type: punctuation, offset: 13388, content: ), id: KR3j0167_krp_001-bkkpn6}
   - {type: indent, offset: 13388, content: 　　　　, id: KR3j0167_krp_001-bkkind159}
@@ -4362,6 +4364,7 @@ markers:
   - {type: line-break, offset: 13395, content: '', id: KR3j0167_WYG_001-52b08}
   - {type: substitution, offset: 13397, original: 懐, replacement: 懷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20626}}
   - {type: punctuation, offset: 13404, content: (, id: KR3j0167_krp_001-bkkpn7}
+  - {type: voice, offset: 13404, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 13405, content: /, id: KR3j0167_krp_001-bkkpn8}
   - {type: punctuation, offset: 13405, content: ), id: KR3j0167_krp_001-bkkpn9}
   - {type: indent, offset: 13405, content: 　　　　　　, id: KR3j0167_krp_001-bkkind160}
@@ -4623,4 +4626,4 @@ markers:
 
       ', id: KR3j0167_krp_001-bkkkrnewl989}
   back: []
-hash: sha256:de1487b505fc0d03384d458cb77022b6d502d01edb67a8eb59549b256db5d0cc
+hash: sha256:f71dcff0c0644965406b2f27ace643c9d6a6d3229744a527d40d50f9f6289103
